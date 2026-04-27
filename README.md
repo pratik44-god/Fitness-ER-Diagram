@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🏋️ Fitness Coaching Platform - ER Diagram
 
 ## 📌 Overview
@@ -139,3 +140,4 @@ The system allows coaches (trainers) and owners to manage clients, subscription 
 
 This ER diagram is designed for learning and initial system design.
 It can be extended further based on real-world requirements.
+=======
